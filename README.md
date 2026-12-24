@@ -25,6 +25,6 @@
 
 ## 许可
 
-本仓库中由 toneywoo 享有著作权的原创代码与文档，自 2026-12-22 起依 **AI Copyleft Public License 0.1（草案）** 发布，全文见 [`LICENSE`](LICENSE)（中文文本为准，英文参考译本见 [`LICENSE.en.md`](LICENSE.en.md)）。
+本仓库中由 toneywoo 享有著作权的原创代码与文档，自 2026-12-25 起依 **AI Copyleft Public License 0.3（草案）** 发布，全文见 [`LICENSE.zh.md`](LICENSE.zh.md)（中文文本为授权文本，英文对照见 [`LICENSE.en.md`](LICENSE.en.md)）。
 
-本协议不溯及既往（第 2.5 条）。仓库内附带的第三方组件仍适用其各自原有许可，不在本协议授予范围内。
+此前依 0.1 草案发布的版本仍按原版本授权；本协议不溯及既往（第 2.5 条）。仓库内附带的第三方组件仍适用其各自原有许可，不在本协议授予范围内。
