@@ -1,12 +1,9 @@
-AI Copyleft Public License (AICPL)
-Version 0.3 — Draft
+AI Copyleft Public License (AICPL) 0.3 — Draft
 
-The license texts are provided in:
+Copyright (c) 2026 toneywoo
 
-- LICENSE.zh.md (Chinese)
-- LICENSE.en.md (English)
+This repository is licensed under the AI Copyleft Public License 0.3 (draft).
+The Chinese text governs; the full texts are available at:
 
-For this repository's own content, the Chinese text governs and the English
-text is a reference translation. That choice belongs to this repository as
-licensor and does not bind adopters, who may choose either language version
-for their own projects.
+  https://github.com/toneywoo/ai-copyleft/blob/v0.3-draft-2026-12-25/LICENSE.zh.md
+  https://github.com/toneywoo/ai-copyleft/blob/v0.3-draft-2026-12-25/LICENSE.en.md
