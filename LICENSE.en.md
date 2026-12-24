@@ -156,59 +156,78 @@ Section 1  Definitions
      network.
 
 1.10  "Corresponding Materials" means the minimal set necessary for the
-     Training Result to be understood, reproduced and modified, including:
+     Training Result to be understood, verified and modified, including:
      model architecture and configuration, training code, key
      hyperparameters, data processing and cleaning pipeline, a list of
-     training data sources (identifying the Work and its location), derived
-     data, Derived Data Materials, datasets, indices, retrieval snapshots
-     and annotation materials necessary to reproduce the Training Result,
-     retrieval results or service behaviour, and the checkpoints on which
-     Training relied.
+     training data sources (identifying the Work and its location), the
+     checkpoints on which Training relied, and derived data, Derived Data
+     Materials, datasets, indices, retrieval snapshots and annotation
+     materials necessary for using, modifying or verifying the Training
+     Result, retrieval results or service behaviour. Corresponding Materials
+     are provided under Section 4.2(D); any part that is also a deliverable
+     component or a component required for Full Reproducibility under
+     Section 1.12 shall still be made publicly available under
+     Section 4.2(C).
 
 1.11  "Disclose" / "Disclosure" means the public statement made under
      Section 3.3.
 
-1.12  "Full Reproducibility" means that a recipient can load, run and modify
-     the Training Result and, under the same or an identifiable model
+1.12  "Full Reproducibility" is assessed with respect to the Training Result
+     itself (including deliverable components such as model weights,
+     parameters, adapters, indices, knowledge bases and Derived Data
+     Materials) and means that a recipient can independently load, run and
+     modify the Training Result and, under the same or an identifiable model
      version, inputs, parameters, random seeds, retrieval snapshot and
      publicly documented runtime environment, obtain substantially the same
      model functionality, behaviour and outputs as provided by the
      distributor, without depending on the distributor, the Licensor or any
-     third party to separately provide undisclosed weights, parameters, data,
-     access permissions, keys, server-side processing or other authorization.
-     Non-material differences caused by randomness, hardware, inference
-     framework, quantization or version differences that can be explained or
-     eliminated by random seeds, parameters, environment description,
-     retrieval snapshot or other reasonable means do not constitute a failure
-     of Full Reproducibility; however, functionality or differences
-     maintained through undisclosed server-side processing, hidden data,
-     additional keys or unobtainable components still do not constitute Full
-     Reproducibility. Full Reproducibility is assessed for the Training
-     Result as a whole and is not determined by splitting off
-     individual weight modules, functionality or contributions; a recipient
-     that cannot obtain any weights, parameters or other components necessary
-     to achieve all functionality of the Training Result (including the
-     base-model weights on which the Training Result relies) does not have
-     Full Reproducibility. A required component does not constitute an obstacle
-     if the recipient can lawfully obtain it from a public source and its
-     original license permits the uses under this License; such components
-     remain provided under their original licenses and are not changed by
-     this License, and their existing attribution, acceptable-use,
-     scale-threshold or similar conditions are not treated as stricter
-     restrictions added by the distributor under Section 5.1(c) and do not
-     by themselves exclude Path B, provided the recipient can lawfully
-     obtain them and use them for the lawful use, modification and
-     redistribution of the Training Result; where a Training
-     Result is provided only as a hosted service or interface, without
-     enabling the recipient to obtain a loadable copy, Full Reproducibility
-     is not met. As to Derived Data Materials, Full Reproducibility means
-     that a recipient can lawfully obtain the Derived Data Materials and
-     continue to process, use or distribute them, and can reproduce their
-     content, processing results and the processing pipeline, configuration
-     and source information necessary therefor, without depending on the
-     distributor to separately provide undisclosed data or processing
-     environments; delivering only retrieval results, partial samples,
-     interfaces or services does not constitute Full Reproducibility.
+     third party to separately provide undisclosed weights, parameters, data
+     needed for operation or retrieval, access permissions, keys, server-side
+     processing or other authorization.
+     This Section does not require the recipient to re-execute the training
+     process from the original training corpus or to reproduce the training
+     process itself; the distributor's obligation to provide Corresponding
+     Materials under Section 4.2(D) is not limited by this sentence. For a
+     Training Result consisting of model weights, parameters, adapters or
+     other model representations, Full Reproducibility requires at least
+     that the recipient obtain weights, parameters and other necessary
+     components sufficient to independently load, run and achieve all
+     functionality of the result; providing only partial weights, incremental
+     weights or fragments that depend on undisclosed parts does not
+     constitute Full Reproducibility. Non-material differences caused by
+     randomness, hardware, inference framework, quantization or version
+     differences that can be explained or eliminated by random seeds,
+     parameters, environment description, retrieval snapshot or other
+     reasonable means do not constitute a failure of Full Reproducibility;
+     however, functionality or differences maintained through undisclosed
+     server-side processing, hidden data, additional keys or unobtainable
+     components still do not constitute Full Reproducibility. Full
+     Reproducibility is assessed for the Training Result as a whole and is
+     not determined by splitting off individual weight modules,
+     functionality or contributions; a recipient that cannot obtain any
+     weights, parameters or other components necessary to achieve all
+     functionality of the Training Result (including the base-model weights
+     on which the Training Result relies) does not have Full Reproducibility.
+     A required component does not constitute an obstacle if the recipient
+     can lawfully obtain it from a public source and its original license
+     permits the uses under this License; such components remain provided
+     under their original licenses and are not changed by this License, and
+     their existing attribution, acceptable-use, scale-threshold or similar
+     conditions are not treated as stricter restrictions added by the
+     distributor under Section 5.1(c) and do not by themselves exclude
+     Path B, provided the recipient can lawfully obtain them and use them for
+     the lawful use, modification and redistribution of the Training Result;
+     where a Training Result is provided only as a hosted service or
+     interface, without enabling the recipient to obtain a loadable copy,
+     Full Reproducibility is not met. As to Derived Data Materials, Full
+     Reproducibility means that a recipient can lawfully obtain the Derived
+     Data Materials and continue to process, use or distribute them, and can
+     reproduce their content, processing results and the processing pipeline,
+     configuration and source information necessary therefor, without
+     depending on the distributor to separately provide undisclosed data or
+     processing environments; delivering only retrieval results, partial
+     samples, interfaces or services does not constitute Full
+     Reproducibility.
 
 1.13  "Affiliate" means an entity that controls, is controlled by, or is
      under common control with you. "Control" means directly or indirectly:
@@ -252,6 +271,12 @@ Section 1  Definitions
      A Data Processor or Data Distributor acting in its own name is "you"
      under Section 1.3; one acting on instructions or for the benefit of
      another is governed by Section 1.3(b).
+
+1.16  "Source of Data Rights" means, other than the Licensor, a person that
+     under law has rights in, or authority to dispose of, specified content
+     of the Work, personal information, datasets, Derived Data Materials or
+     other materials; a personal-information subject only as to their own
+     personal information.
 
 
 --------------------------------------------------------------------
@@ -397,15 +422,20 @@ Section 3  Two paths to training, and disclosure
      invalidated, but liability for the period of non-performance is not
      excused; where Section 3.6 applies, the license is deemed never obtained.
      Where the Work's substantive contribution is inseparable from base-model
-     weights, training data, checkpoints, indices, model service environments
-     or other components that cannot lawfully be provided, or you cannot
-     enable recipients to achieve Full Reproducibility of the Training Result
-     (Sections 1.12 and 4.2), you may not begin or continue the relevant
-     Training or model processing under Path B; you shall obtain a separate
-     written license under Section 3.1 or stop the relevant conduct; whether
-     Training or use already carried out constitutes infringement is
-     determined under applicable law. As to Derived Data Materials, where
-     those materials or their processing pipeline and source lists cannot be
+     weights, indices, model service environments or other components that
+     cannot lawfully be provided and are necessary to load, run or modify the
+     Training Result, or you cannot enable recipients to achieve Full
+     Reproducibility of the Training Result (Sections 1.12 and 4.2), you may
+     not begin or continue the relevant Training or model processing under
+     Path B; you shall obtain a separate written license under Section 3.1 or
+     stop the relevant conduct; whether Training or use already carried out
+     constitutes infringement is determined under applicable law. Materials
+     existing only as training corpora, cleaning pipelines or training
+     records and not being components necessary for Full Reproducibility are
+     not governed by the preceding sentence on not beginning or continuing
+     under Path B, but the provision of Corresponding Materials remains
+     subject to Section 4.2(D). As to Derived Data Materials, where those
+     materials or their processing pipeline and source lists cannot be
      provided in full, or the data or components they rely on cannot lawfully
      be obtained, you likewise may not process, distribute or provide them
      under Path B.
@@ -484,7 +514,7 @@ Section 3  Two paths to training, and disclosure
      to you nor makes the relevant conduct licensed.
 
 3.8  Withdrawal, deletion and cessation of provision. Where the Licensor or
-     the source of data rights lawfully requires deletion, withdrawal,
+     a Source of Data Rights lawfully requires deletion, withdrawal,
      cessation of processing or cessation of provision of specified content,
      Derived Data Materials, indices, retrieval snapshots or related
      services, you shall, to the extent permitted by law and technically
@@ -497,17 +527,18 @@ Section 3  Two paths to training, and disclosure
      services or other model processing. Where deletion, isolation or return
      is impossible because of personal information, third-party rights or
      legal prohibition, no exemption arises; you shall obtain the necessary
-     authorizations, provide lawful substitute materials, or stop the
-     relevant Path B conduct. The obligation under this Section to stop
-     Training, distribution or external services is limited to the relevant
-     content, materials, indices, retrieval snapshots or services to the
-     extent they are necessary for Full Reproducibility (Sections 1.10,
-     1.12); where after deletion, isolation, return or lawful substitution
-     the recipient can still fully reproduce the Training Result, the
-     obligation under Section 3.2 to stop the entire Training Result or
-     service is not triggered; where the materials remain necessary for Full
-     Reproducibility and cannot lawfully be provided, Path B does not hold
-     and Sections 3.2 and 4.2 apply.
+     authorizations or provide lawful substitute materials, and where such
+     materials are necessary for Full Reproducibility, stop the relevant
+     Path B conduct. The obligation under this Section to stop Training,
+     distribution or external services is limited to the relevant content,
+     materials, indices, retrieval snapshots or services to the extent they
+     are necessary for Full Reproducibility under Section 1.12; where after
+     deletion, isolation, return or lawful substitution the recipient can
+     still fully reproduce the Training Result, the obligation under
+     Section 3.2 to stop the entire Training Result or service is not
+     triggered; where the materials remain necessary for Full Reproducibility
+     and cannot lawfully be provided, Path B does not hold and Sections 3.2
+     and 4.2 apply.
 
 
 --------------------------------------------------------------------
@@ -530,8 +561,9 @@ Section 4  Treatment of Training Results
          licensing of the same Training Result does not satisfy this item;
      (C) make the Training Result publicly available in a free and
          searchable manner, including model weights, parameters and other
-         necessary materials sufficient to load, run and reproduce all
-         functionality of the Training Result; where the Training Result is
+         necessary materials sufficient to enable recipients to
+         independently load, run, modify and reproduce all functionality of
+         the Training Result; where the Training Result is
          Derived Data Materials, provide those Derived Data Materials and the
          processing pipeline, configuration and source lists necessary to
          reproduce them;
@@ -542,23 +574,33 @@ Section 4  Treatment of Training Results
          undisclosed parts, or failing to provide together all materials
          needed for Full Reproducibility, does not satisfy this item; nor
          does it satisfy this item where the Work's substantive contribution
-         is inseparable from components that cannot lawfully be provided;
+         is inseparable from base-model weights, indices, model service
+         environments or other components that cannot lawfully be provided
+         and are necessary for Full Reproducibility;
      (D) provide the Corresponding Materials or a path to obtain them; where
          the Corresponding Materials involve personal information,
          third-party confidential information or others' rights, they may be
          provided in redacted, summarized, banded or confidential-review
          form, and any part that genuinely cannot be provided is governed by
-         Section 3.4. This License does not require the original training
-         corpus unrelated to Full Reproducibility to be opened; however,
-         derived data, datasets, indices, retrieval snapshots, cleaning
-         pipelines and annotation materials necessary to reproduce the
-         Training Result, the index, the retrieval results or service
-         behaviour form part of the Corresponding Materials or the components
-         required for Full Reproducibility. Where they cannot be provided
-         because of personal information, third-party rights, trade secrets
-         or legal prohibitions, no exemption arises; Path B cannot be
-         performed, and you shall obtain a separate written license under
-         Section 3.1 or stop the relevant conduct.
+         Section 3.4; however, such restricted forms apply only to
+         Corresponding Materials that are not deliverable components or
+         components required for Full Reproducibility under Section 1.12.
+         Components that are deliverable components enabling the Training
+         Result to be loaded, run and modified, or that are required for
+         Full Reproducibility, shall be made publicly available under
+         Section 4.2(C) and may not be replaced by redaction, summary,
+         banding or confidential review; where they cannot be made publicly
+         available, Path B does not hold. This License does not require the
+         original training corpus unrelated to Full Reproducibility to be
+         opened; derived data, datasets, cleaning pipelines or annotation
+         materials that are not delivered as the Training Result and are
+         provided only as Corresponding Materials do not by themselves make
+         Path B unperformable merely because they are provided only in
+         restricted form. Where a component required for
+         Full Reproducibility cannot be made publicly available because of
+         personal information, third-party rights, trade secrets or legal
+         prohibitions, no exemption arises; you shall obtain a separate
+         written license under Section 3.1 or stop the relevant conduct.
      When distributing a Training Result under this Section, you must be
      able to make it fully reproducible by recipients and be entitled to
      make the grants above. This License does not obtain or provide for you
@@ -577,16 +619,16 @@ Section 4  Treatment of Training Results
      service, or any other arrangement that prevents recipients from
      achieving Full Reproducibility, are deemed a failure to perform this
      Section. Where the Work's substantive contribution is inseparable from
-     base-model weights, training data, checkpoints, indices, model service
-     environments or other components that cannot lawfully be provided, or
-     providing only an adapter, API, hosted service, configuration summary,
-     training logs or partial weights is insufficient to enable recipients
-     to achieve Full Reproducibility of the Training Result, you may not
-     distribute or provide the Training Result externally under Path B; you
-     shall obtain the necessary third-party authorizations, provide lawful
-     substitute materials, or obtain a
-     separate written license under Section 3.1, and Section 3.2 on not
-     continuing the relevant Training or model processing applies. The
+     base-model weights, indices, model service environments or other
+     components that cannot lawfully be provided and are necessary to load,
+     run or modify the Training Result, or providing only an adapter, API,
+     hosted service, configuration summary, training logs or partial weights
+     is insufficient to enable recipients to achieve Full Reproducibility of
+     the Training Result, you may not distribute or provide the Training
+     Result externally under Path B; you shall obtain the necessary
+     third-party authorizations, provide lawful substitute materials, or
+     obtain a separate written license under Section 3.1, and Section 3.2 on
+     not continuing the relevant Training or model processing applies. The
      limitation in Section 1.1 on the scope of rights limits only the grant
      made by the Licensor and does not reduce your obligations under this
      Section.
