@@ -9,12 +9,17 @@ All content in this repository in which the copyright holder holds rights is
 released under version 0.3 (draft) of this License.
 
 [Usage note — not part of the terms]
-Add to the head of each source file:
+When adopting this License:
+1. Place the full text of one chosen language in the LICENSE file at the
+   project root; if both languages are provided, keep both full texts and
+   state in the project documentation which text governs (this repository
+   uses a root LICENSE pointer with LICENSE.zh.md and LICENSE.en.md).
+2. Add to the head of each source file:
 
     Copyright (c) <year> <holder>
-    Licensed under AICPL 0.3 (draft).
+    Licensed under AICPL 0.3 (draft), see LICENSE.
 
-and make sure the documentation carries the same notice.
+3. Make sure the documentation carries the same notice.
 
 
 Preamble
@@ -186,7 +191,14 @@ Section 1  Definitions
      base-model weights on which the Training Result relies) does not have
      Full Reproducibility. A required component does not constitute an obstacle
      if the recipient can lawfully obtain it from a public source and its
-     original license permits the uses under this License; where a Training
+     original license permits the uses under this License; such components
+     remain provided under their original licenses and are not changed by
+     this License, and their existing attribution, acceptable-use,
+     scale-threshold or similar conditions are not treated as stricter
+     restrictions added by the distributor under Section 5.1(c) and do not
+     by themselves exclude Path B, provided the recipient can lawfully
+     obtain them and use them for the lawful use, modification and
+     redistribution of the Training Result; where a Training
      Result is provided only as a hosted service or interface, without
      enabling the recipient to obtain a loadable copy, Full Reproducibility
      is not met. As to Derived Data Materials, Full Reproducibility means
@@ -225,7 +237,12 @@ Section 1  Definitions
      work, a database-right subject matter or are substantially similar to
      the Work. Facts, ideas or methods independently formed without using
      the Work, its copies or Model Processing Materials are not Derived Data
-     Materials.
+     Materials. Where Derived Data Materials are controlled by copyright,
+     database rights or other statutory rights, the application of this
+     License to them operates as a condition of the license; where they are
+     not controlled by such rights, it operates as a contractual obligation
+     owed to parties that accept this License and does not by itself create
+     a rights burden on third parties that have not accepted this License.
 
 1.15  "Data Processor" means a party carrying out the processing referred
      to in the preceding Section; "Data Distributor" means a party providing
@@ -255,7 +272,11 @@ Section 2  Scope of grant; training is not licensed
 
 2.3  If you enter into a separate written license under Section 3.1, that
      license governs; otherwise this License accepts no other modification
-     or supplement.
+     or supplement. This Section means that the terms of this License may
+     not be added to, deleted from or varied in respect of a work released
+     under this License; the copying, distribution, quotation, commentary,
+     teaching and modification of the license text itself permitted by
+     Section 8.2 are not restricted by this Section.
 
 2.4  This License grants no trademark, trade name or patent rights.
 
@@ -468,7 +489,8 @@ Section 3  Two paths to training, and disclosure
      Derived Data Materials, indices, retrieval snapshots or related
      services, you shall, to the extent permitted by law and technically
      feasible, stop new processing, Training, index updates, cache use,
-     distribution and external services, and delete, isolate or return the
+     distribution and external services provided using such materials in
+     respect of the relevant content, and delete, isolate or return the
      relevant materials; where retention is genuinely necessary for backup,
      evidence or compliance with legal obligations, the retained materials
      may not continue to be used for Training, retrieval augmentation, model
@@ -476,7 +498,16 @@ Section 3  Two paths to training, and disclosure
      is impossible because of personal information, third-party rights or
      legal prohibition, no exemption arises; you shall obtain the necessary
      authorizations, provide lawful substitute materials, or stop the
-     relevant Path B conduct.
+     relevant Path B conduct. The obligation under this Section to stop
+     Training, distribution or external services is limited to the relevant
+     content, materials, indices, retrieval snapshots or services to the
+     extent they are necessary for Full Reproducibility (Sections 1.10,
+     1.12); where after deletion, isolation, return or lawful substitution
+     the recipient can still fully reproduce the Training Result, the
+     obligation under Section 3.2 to stop the entire Training Result or
+     service is not triggered; where the materials remain necessary for Full
+     Reproducibility and cannot lawfully be provided, Path B does not hold
+     and Sections 3.2 and 4.2 apply.
 
 
 --------------------------------------------------------------------
